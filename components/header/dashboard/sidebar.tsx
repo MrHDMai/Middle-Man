@@ -30,11 +30,11 @@ export function SidebarNav() {
     <aside
       className={classNames(
         !isOpen && "fixed -translate-x-full h-full",
-        "z-20 w-64 pt-20 border-r border-gray-200 transition-transform bg-white sm:translate-x-0 dark:bg-gray-800 dark:border-gray-700"
+        "z-20 w-64 pt-20 border-r border-gray-200 transition-transform bg-white sm:translate-x-0 dark:bg-darkSecondary dark:border-gray-700"
       )}
       aria-label="Sidebar"
     >
-      <div className="h-full px-3 pb-4 overflow-y-auto bg-white dark:bg-gray-800">
+      <div className="h-full px-3 pb-4 overflow-y-auto bg-white dark:bg-darkSecondary">
         <ul className="space-y-2 font-medium">
           {getRoutes().map((route: Route) => (
             <li key={route.title}>

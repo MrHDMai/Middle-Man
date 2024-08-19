@@ -1,4 +1,4 @@
-import Toolbar from "../permanent/Toolbar";
+import Toolbar from "../permanent/toolbar";
 import { SidebarButton, SidebarNav } from "../dashboard/sidebar";
 
 export default async function ProfileNav() {

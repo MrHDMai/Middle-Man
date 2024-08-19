@@ -14,7 +14,7 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <body className={inter.className}>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
-          <main className="flex min-h-screen bg-gray-100 dark:bg-[#0C1017]">
+          <main className="flex min-h-screen bg-lightBackground text-lightText dark:bg-darkBackground dark:text-darkText">
             {children}
           </main>
         </ThemeProvider>

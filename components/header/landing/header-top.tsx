@@ -3,7 +3,7 @@ import Toolbar from "../permanent/toolbar";
 
 const HeadersTop = () => {
   return (
-    <div className='border-b border-gray-200 hidden dark:bg-gray-800 sm:flex'>
+    <div className='border-b border-gray-200 hidden dark:bg-darkBg sm:flex'>
       <div className='container py-4'>
         <div className="flex justify-between items-center">
           {/* Social media icons */}
